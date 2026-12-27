@@ -11848,7 +11848,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C25792"
+		(property "JLCPCB Part #" "C25819"
 			(at 48.26 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11870,7 +11870,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF4702TCE"
+		(property "Manufacturer Part Number" "0603WAF4702T5E"
 			(at 48.26 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -22770,7 +22770,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 218.1352 72.39 0)
 			(hide yes)
 			(show_name no)
