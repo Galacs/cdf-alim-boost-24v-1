@@ -1,6 +1,6 @@
 # CDF Alim Boost 24V 1
 
-*2026-10-03 - 2026-10-10*
+*Rev 1: 2026-10-03 - 2026-10-10 | Rev 2: 2026-12-27 - 2026-12-27*
 
 24V 10A boost power supply for the CDF series with an 18V nominal input (14V-23V range), input protection, 24V 10A output efuse and a 3V3 housekeeping rail.
 
