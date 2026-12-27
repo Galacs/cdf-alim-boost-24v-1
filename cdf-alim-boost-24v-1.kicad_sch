@@ -5072,6 +5072,12 @@
 		(uuid "360bd642-f0c5-47eb-9d32-67a5fab705a8")
 	)
 	(junction
+		(at 204.47 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38b9a5a3-d8d6-4b45-b556-ce589dbd42a2")
+	)
+	(junction
 		(at 156.21 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5919,6 +5925,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 66.04) (xy 204.47 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "179c4707-6ae9-45d2-ba44-42e71cfff99c")
+	)
+	(wire
+		(pts
 			(xy 207.01 50.8) (xy 212.09 50.8)
 		)
 		(stroke
@@ -6159,16 +6175,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 66.04) (xy 207.01 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a47f272-5298-433c-b22d-061c5eec0bd3")
-	)
-	(wire
-		(pts
 			(xy 269.24 39.37) (xy 274.32 39.37)
 		)
 		(stroke
@@ -6316,6 +6322,16 @@
 			(type default)
 		)
 		(uuid "33cc29ae-6e71-473a-a997-efd615dc1e71")
+	)
+	(wire
+		(pts
+			(xy 203.2 66.04) (xy 204.47 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3535f2fd-70ae-4aaf-ad48-284706c9d677")
 	)
 	(wire
 		(pts
@@ -6516,16 +6532,6 @@
 			(type default)
 		)
 		(uuid "482d0560-1652-495d-bc78-b8681bb8bd7f")
-	)
-	(wire
-		(pts
-			(xy 207.01 72.39) (xy 210.82 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48323547-30e9-46f0-9d57-f9acd7853931")
 	)
 	(wire
 		(pts
@@ -6766,16 +6772,6 @@
 			(type default)
 		)
 		(uuid "5b7192db-6af5-4abf-b16d-efcec4668217")
-	)
-	(wire
-		(pts
-			(xy 210.82 72.39) (xy 210.82 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b8029d1-e5e4-4bc0-9da8-5614d49bfd1f")
 	)
 	(wire
 		(pts
@@ -8176,16 +8172,6 @@
 			(type default)
 		)
 		(uuid "dcf4dffc-c432-4ca1-96ac-3ee550cbffde")
-	)
-	(wire
-		(pts
-			(xy 207.01 66.04) (xy 203.2 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd34834c-9c41-46df-a403-ece1a7cbd5a1")
 	)
 	(wire
 		(pts
@@ -13947,83 +13933,6 @@
 			(project "cdf-alim-boost-24v-1"
 				(path "/c1d68e1e-31aa-4338-bfd5-3714fe43b2c6"
 					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+BATT")
-		(at 210.82 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4e9bd5ac-fc82-41ce-a343-ef517bd9fb5e")
-		(property "Reference" "#PWR044"
-			(at 210.82 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+VCC"
-			(at 210.82 67.056 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 210.82 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9d7b11aa-685b-4c93-83b9-9ab5a1857926")
-		)
-		(instances
-			(project "cdf-alim-boost-24v-1"
-				(path "/c1d68e1e-31aa-4338-bfd5-3714fe43b2c6"
-					(reference "#PWR044")
 					(unit 1)
 				)
 			)
